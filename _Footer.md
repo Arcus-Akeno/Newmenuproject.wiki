@@ -27,4 +27,4 @@ I also redesigned the settings menu to have sliders for master,music and SFX vol
 08/12/2025
 I have added a dropdown menu for fullscreen,windowed and windowed borderless. At the moment it does not do anything but I will work on it and test it later when I make it functional.
 
-<img width="1053" height="484" alt="Screenshot 2026-01-15 153518" src="https://github.com/user-attachments/assets/6cbdc654-d7b4-4be7-8a21-88f23732af69" />
+
